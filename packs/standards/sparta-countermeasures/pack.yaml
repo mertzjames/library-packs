@@ -4,7 +4,7 @@ pack:
   name: SPARTA Countermeasures
   version: 1.0.0
   pack_type: compliance
-  author: Precogly
+  author: mertzjames
   description: The 90 SPARTA® v4.0.1 countermeasures (CM0001 to CM0090) from The Aerospace Corporation
     as a framework, so space threat-library countermeasures can be mapped to the SPARTA countermeasure
     they implement and shown in the compliance matrix. Requirement descriptions are the countermeasure
