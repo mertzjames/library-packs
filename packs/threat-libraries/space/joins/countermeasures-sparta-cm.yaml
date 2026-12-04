@@ -250,11 +250,11 @@ mappings:
   sufficiency: full
 - countermeasure: bus-message-authentication
   requirements:
-  - CM0050
+  - CM0031
   sufficiency: full
 - countermeasure: bus-message-authentication
   requirements:
-  - CM0031
+  - CM0050
   sufficiency: partial
 - countermeasure: bus-segmentation
   requirements:
@@ -264,10 +264,6 @@ mappings:
   requirements:
   - CM0038
   sufficiency: full
-- countermeasure: hosted-payload-isolation
-  requirements:
-  - CM0064
-  sufficiency: partial
 - countermeasure: resilient-pnt
   requirements:
   - CM0048
@@ -316,7 +312,7 @@ mappings:
 - countermeasure: key-rotation-otar
   requirements:
   - CM0030
-  sufficiency: full
+  sufficiency: partial
 - countermeasure: key-compromise-recovery
   requirements:
   - CM0030
@@ -357,8 +353,9 @@ mappings:
   sufficiency: partial
 - countermeasure: relay-link-protection
   requirements:
-  - CM0033
-  sufficiency: full
+  - CM0002
+  - CM0031
+  sufficiency: partial
 - countermeasure: crypto-unit-hardening
   requirements:
   - CM0002

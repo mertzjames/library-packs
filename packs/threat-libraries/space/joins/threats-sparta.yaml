@@ -198,8 +198,8 @@ mappings:
   - PER-0004
 - threat: kmf-key-inventory-loss
   entries:
-  - DE-0002.01
   - IA-0007
+  - IMP-0010
 - threat: pdp-tasking-portal-abuse
   entries:
   - IA-0009.03
@@ -421,7 +421,6 @@ mappings:
   entries:
   - EX-0014.04
   - DE-0003.10
-  - EX-0002
 - threat: gnss-signal-jamming
   entries:
   - EX-0016.03
@@ -493,7 +492,7 @@ mappings:
 - threat: pl-bent-pipe-transponder-hijack
   entries:
   - IMP-0011
-  - EX-0016.01
+  - DE-0004
   - RD-0001.01
 - threat: hp-pivot-to-host-spacecraft
   entries:

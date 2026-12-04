@@ -481,7 +481,7 @@ mappings:
 - threat: op-deceived-by-falsified-telemetry
   entries:
   - tampering
-  - information-disclosure
+  - spoofing
 - threat: rpo-close-range-emanation-collection
   entries:
   - information-disclosure

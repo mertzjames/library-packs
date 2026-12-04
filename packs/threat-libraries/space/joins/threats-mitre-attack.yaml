@@ -153,4 +153,4 @@ mappings:
 - threat: op-credential-theft-c2-access
   entries:
   - T1078
-  - T1110
+  - T1552.001

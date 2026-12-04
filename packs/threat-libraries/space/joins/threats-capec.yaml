@@ -65,7 +65,7 @@ mappings:
   - CAPEC-98
 - threat: op-credential-theft-c2-access
   entries:
-  - CAPEC-600
+  - CAPEC-593
 - threat: op-insider-misuse-commanding
   entries:
   - CAPEC-122
